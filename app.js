@@ -22,7 +22,7 @@ const EN = {
   k3: "Salon & barbershop", d3: "Online booking that only offers free times: the site keeps each master's diary and never books one slot twice. In the admin panel the owner sees the bookings and changes prices, the team and every text.",
   c_menu: "Menu", c_book: "Table booking", c_cat: "Catalogue", c_deliv: "Delivery", c_wa: "WhatsApp orders", c_admin: "Admin panel",
   k4: "Hotel & guesthouse", d4: "Rooms with prices, meals, day trips and a booking form that opens WhatsApp with the dates and room already written. In Georgian and English, for tourists.", c_rooms: "Rooms", c_wabook: "WhatsApp booking",
-  k5: "Boutique hotel & restaurant", d5: "My best work so far: photos that move as you scroll, rooms that slide sideways and a 3D room key. A restaurant menu, a wine bar and room or table booking by WhatsApp.", c_motion: "Motion & 3D",
+  k5: "Boutique hotel & restaurant", d5: "A hotel site that comes alive with motion: photos that move as you scroll, rooms that slide sideways and a 3D room key. A restaurant menu, a wine bar and room or table booking by WhatsApp.", c_motion: "Motion & 3D",
   c_price: "Prices", c_masters: "Team", c_online: "Online booking", open: "Open the live site",
   k6: "Online store", d6: "A full online store for furniture and home goods: search and filters, cart, wishlist, checkout, customer accounts and an admin panel. Prices in lari. Built with Next.js and Supabase. Demo version.", c_shop: "Cart & checkout", code: "Code on GitHub",
   fTitle: "What you get", fSub: "Everything a small business needs. Nothing it doesn't.",
