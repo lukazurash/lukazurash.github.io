@@ -1,163 +1,412 @@
 <!doctype html>
-<html lang="ka" class="no-js">
+<html lang="ka">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ლუკა — საიტები ნებისმიერი ბიზნესისთვის</title>
-<meta name="description" content="ვაკეთებ სწრაფ და ლამაზ საიტებს ნებისმიერი ბიზნესისთვის: მენიუ, ფასები, ონლაინ ჯავშანი და შეკვეთა პირდაპირ WhatsApp-ზე.">
-<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f0e0d" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="ლუკა — საიტები ნებისმიერი ბიზნესისთვის">
-<meta property="og:description" content="საიტები ნებისმიერი ბიზნესისთვის: კაფე, სასტუმრო, მაღაზია, სალონი, კლინიკა და სხვა. ნახეთ ნამუშევრები.">
-<meta property="og:image" content="https://lukazurash.github.io/img/kera.jpg">
-<meta property="og:url" content="https://lukazurash.github.io/">
+<title>ლუკა — ვებ-დეველოპმენტი ბიზნესისთვის</title>
+<meta name="description" content="ვქმნი თანამედროვე, სწრაფ საიტებს და ვებ-პლატფორმებს, რომლებიც ბიზნესს კლიენტების მოზიდვასა და გაყიდვების ზრდაში ეხმარება. ონლაინ მაღაზიები, დაჯავშნის სისტემები, უძრავი ქონების პლატფორმები.">
+<link rel="canonical" href="https://lukazurash.github.io/">
+<meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Luka — Web development">
+<meta property="og:title" content="ლუკა — ვებ-დეველოპმენტი ბიზნესისთვის">
+<meta property="og:description" content="თანამედროვე საიტები და ვებ-პლატფორმები: ონლაინ მაღაზია, დაჯავშნის სისტემა, უძრავი ქონების მარკეტპლეისი. ნახეთ ნამუშევრები.">
+<meta property="og:url" content="https://lukazurash.github.io/">
+<meta property="og:image" content="https://lukazurash.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ka_GE">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/work/aldera-home-800.webp" imagesrcset="img/work/aldera-home-800.webp 800w, img/work/aldera-home.webp 1440w" imagesizes="(min-width: 960px) 46vw, 92vw">
+<link rel="stylesheet" href="css/site.css?v=3">
+<script>document.documentElement.classList.add("js");try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lk-lang");if(l==="en"||l==="ka")document.documentElement.lang=l}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Luka — Web development","url":"https://lukazurash.github.io/","image":"https://lukazurash.github.io/img/og.jpg","description":"Websites, online stores, booking systems and web applications for businesses.","areaServed":"GE","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"knowsLanguage":["ka","en"],"sameAs":["https://github.com/lukazurash"]}
+</script>
 </head>
 <body>
-<a class="skip" href="#work" data-i18n="skip">ნამუშევრებზე გადასვლა</a>
+<a class="skip" href="#main" data-i18n="skip">მთავარ შინაარსზე გადასვლა</a>
 
 <header class="nav" id="nav">
-  <div class="nav-in">
-    <a class="brand" href="#top" aria-label="Luka">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M11 8v16h10" /></svg>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Luka, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M11 8v16h10"/></svg>
       <span data-i18n="brand">ლუკა</span>
     </a>
-    <nav class="links" aria-label="Main">
-      <a href="#work" data-i18n="nWork">ნამუშევრები</a>
-      <a href="#features" data-i18n="nFeat">რას მიიღებთ</a>
-      <a href="#process" data-i18n="nProc">პროცესი</a>
+    <nav class="menu" aria-label="Main" id="menu">
+      <a href="#top" data-i18n="nHome">მთავარი</a>
+      <a href="#work" data-i18n="nWork">პროექტები</a>
+      <a href="#services" data-i18n="nServices">სერვისები</a>
+      <a href="#about" data-i18n="nAbout">ჩემ შესახებ</a>
+      <a href="#contact" data-i18n="nContact">კონტაქტი</a>
+      <span class="ind" aria-hidden="true"></span>
     </nav>
     <div class="nav-end">
-      <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
-      <a class="btn btn-sm" href="#contact" data-i18n="nCta">მომწერეთ</a>
+      <div class="lang" role="group" aria-label="Language / ენა">
+        <button type="button" data-lang="ka" aria-pressed="true">ქარ</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#contact" data-i18n="ctaStart">პროექტის დაწყება</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" data-i18n-aria="menuOpen" aria-label="მენიუს გახსნა"><span></span><span></span></button>
     </div>
   </div>
 </header>
+<div class="sheet" id="sheet" aria-label="Menu">
+  <a href="#top" data-i18n="nHome">მთავარი</a>
+  <a href="#work" data-i18n="nWork">პროექტები</a>
+  <a href="#services" data-i18n="nServices">სერვისები</a>
+  <a href="#about" data-i18n="nAbout">ჩემ შესახებ</a>
+  <a href="#contact" data-i18n="nContact">კონტაქტი</a>
+  <div class="lang" role="group" aria-label="Language / ენა">
+    <button type="button" data-lang="ka" aria-pressed="true">ქართული</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+  </div>
+  <a class="btn btn-primary" href="#contact" data-i18n="ctaStart">პროექტის დაწყება</a>
+</div>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-in">
-      <div class="hero-copy reveal">
-        <p class="eyebrow" data-i18n="eyebrow">საიტები ნებისმიერი ბიზნესისთვის</p>
-        <h1 data-i18n="h1">საიტი, რომელიც კლიენტებს მოგიყვანთ.</h1>
-        <p class="lead" data-i18n="lead">მე ვარ ლუკა. ვაკეთებ სწრაფ და ლამაზ საიტებს ნებისმიერი ბიზნესისთვის: მენიუ, ფასები, ონლაინ ჯავშანი და შეკვეთა პირდაპირ თქვენს WhatsApp-ზე.</p>
-        <div class="cta">
-          <a class="btn" href="#work" data-i18n="ctaWork">ნამუშევრების ნახვა</a>
-          <a class="btn btn-ghost" href="#contact" data-i18n="ctaTalk">მომწერეთ</a>
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="status enter"><i aria-hidden="true"></i><span data-i18n="status">ვიღებ ახალ პროექტებს</span></p>
+          <h1 id="hero-title" class="enter d1" data-i18n-html="h1">ციფრული პროდუქტები <em>თქვენი ბიზნესის ზრდისთვის.</em></h1>
+          <p class="lead enter d2" data-i18n="lead">ვქმნი თანამედროვე, სწრაფ საიტებს და ვებ-პლატფორმებს, რომლებიც ბიზნესს კლიენტების მოზიდვაში, გაყიდვების ზრდასა და ონლაინ განვითარებაში ეხმარება.</p>
+          <div class="cta enter d3">
+            <a class="btn btn-primary" href="#contact"><span data-i18n="ctaStart">პროექტის დაწყება</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn" href="#work" data-i18n="ctaWork">ნამუშევრების ნახვა</a>
+          </div>
+          <div class="hero-meta enter d4">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="metaPlace">თბილისი, საქართველო</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span data-i18n="metaLang">ქართულად და ინგლისურად</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span data-i18n="metaRemote">ვმუშაობ დისტანციურადაც</span></span>
+          </div>
+        </div>
+
+        <div class="showcase enter d5" id="showcase">
+          <div class="window">
+            <div class="bar"><i></i><i></i><i></i><span id="showUrl">aldera-delta.vercel.app</span></div>
+            <div class="screens">
+              <img class="on" src="img/work/aldera-home-800.webp" srcset="img/work/aldera-home-800.webp 800w, img/work/aldera-home.webp 1440w" sizes="(min-width: 960px) 46vw, 92vw" width="800" height="500" alt="Aldera — real estate marketplace, home page" data-url="aldera-delta.vercel.app" fetchpriority="high">
+              <img src="img/work/kera-home-800.webp" srcset="img/work/kera-home-800.webp 800w, img/work/kera-home.webp 1440w" sizes="(min-width: 960px) 46vw, 92vw" width="800" height="500" alt="Kera — online furniture store, home page" data-url="kera-shop.vercel.app" loading="lazy">
+              <img src="img/work/solenne-home-800.webp" srcset="img/work/solenne-home-800.webp 800w, img/work/solenne-home.webp 1440w" sizes="(min-width: 960px) 46vw, 92vw" width="800" height="500" alt="Solenne — hotel booking platform, home page" data-url="solenne-hotels.vercel.app" loading="lazy">
+            </div>
+          </div>
+          <pre class="code" aria-hidden="true"><b>export async function</b> <u>searchListings</u>(q) {
+  <b>const</b> rates = <b>await</b> <u>getRates</u>(); <s>// NBG</s>
+  <b>return</b> db.<u>rpc</u>(<q>"search_listings"</q>, {
+    ...q, rates, limit: <q>12</q>,
+  });
+}</pre>
+          <div class="dots" role="group" aria-label="Projects in the preview">
+            <button type="button" aria-pressed="true" aria-label="Aldera"></button>
+            <button type="button" aria-pressed="false" aria-label="Kera"></button>
+            <button type="button" aria-pressed="false" aria-label="Solenne"></button>
+          </div>
         </div>
       </div>
-      <div class="stack reveal" id="stack" aria-hidden="true">
-        <figure class="frame f-back-l" data-depth="10"><div class="bar"><i></i><i></i><i></i></div><img src="img/solenne.jpg" alt="" width="1200" height="750"></figure>
-        <figure class="frame f-back-r" data-depth="16"><div class="bar"><i></i><i></i><i></i></div><img src="img/aldera.jpg" alt="" width="1200" height="750"></figure>
-        <figure class="frame f-front" data-depth="26"><div class="bar"><i></i><i></i><i></i></div><img src="img/kera.jpg" alt="" width="1200" height="750"></figure>
+
+      <div class="stack-strip enter d5">
+        <p data-i18n="stackTitle">ტექნოლოგიები, რომლებითაც ვმუშაობ</p>
+        <span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span>
       </div>
     </div>
   </section>
 
-  <section class="section" id="work">
+  <!-- Projects -->
+  <section class="section" id="work" aria-labelledby="work-title">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <h2 data-i18n="wTitle">ნამუშევრები</h2>
-        <p data-i18n="wSub">სამი მზა საიტი. გახსენით და სცადეთ ისე, როგორც თქვენი კლიენტი.</p>
+      <header class="head reveal">
+        <p class="eyebrow" data-i18n="workEyebrow">რჩეული პროექტები</p>
+        <h2 id="work-title" data-i18n="workTitle">სამი პლატფორმა, თავიდან ბოლომდე აწყობილი.</h2>
+        <p data-i18n="workSub">თითოეული სრულად მუშა ვებ-აპლიკაციაა: ძებნით, ანგარიშებით, ადმინ პანელით და მონაცემთა ბაზით. ეს საჩვენებელი პროექტებია: მონაცემები გამოგონილია, ფუნქციონალი კი რეალური.</p>
       </header>
-      <div class="work">
-        <article class="card card--wide reveal">
-          <a class="shot" href="https://kera-shop.vercel.app" target="_blank" rel="noopener">
-            <div class="bar"><i></i><i></i><i></i><span>kera-shop.vercel.app</span></div>
-            <img src="img/kera.jpg" alt="Kera — furniture and home goods online store, home page" width="1200" height="750" loading="lazy">
-          </a>
-          <div class="card-body">
-            <p class="kind" data-i18n="k6">ონლაინ მაღაზია</p>
-            <h3>Kera</h3>
-            <p data-i18n="d6">ავეჯისა და სახლის ნივთების სრული ონლაინ მაღაზია: ძებნა და ფილტრები, კალათა, სურვილების სია, შეკვეთის გაფორმება, მომხმარებლის ანგარიში და ადმინ პანელი. ფასები ლარში. Next.js და Supabase. საჩვენებელი ვერსია.</p>
-            <ul class="chips"><li data-i18n="c_shop">კალათა და შეკვეთა</li><li data-i18n="c_admin">ადმინ პანელი</li><li>Next.js</li><li>Supabase</li></ul>
-            <a class="more" href="https://kera-shop.vercel.app" target="_blank" rel="noopener"><span data-i18n="open">საიტის გახსნა</span> <span aria-hidden="true">↗</span></a>
-            <a class="more" href="https://github.com/lukazurash/kera-shop" target="_blank" rel="noopener"><span data-i18n="code">კოდი GitHub-ზე</span> <span aria-hidden="true">↗</span></a>
+
+      <div class="projects">
+        <!-- Kera -->
+        <article class="project p-kera" aria-labelledby="kera-t">
+          <div class="visual reveal">
+            <a class="frame" href="work/kera.html" aria-label="Kera — case study">
+              <span class="tag" data-i18n="demoTag">საჩვენებელი პროექტი</span>
+              <img src="img/work/kera-home-800.webp" srcset="img/work/kera-home-800.webp 800w, img/work/kera-home.webp 1440w" sizes="(min-width: 960px) 60vw, 92vw" width="1440" height="900" loading="lazy" alt="Kera — online furniture store, home page">
+            </a>
+            <div class="phone"><img src="img/work/kera-mobile.webp" width="390" height="844" loading="lazy" alt="Kera on a phone"></div>
+          </div>
+          <div class="text reveal">
+            <p class="kicker"><b>01</b> · <span data-i18n="keraKind">ონლაინ მაღაზია</span></p>
+            <h3 id="kera-t">Kera</h3>
+            <p class="desc" data-i18n="keraDesc">ავეჯისა და სახლის ნივთების ონლაინ მაღაზია საქართველოსთვის: მყიდველი სწრაფად პოულობს ნივთს, ამატებს კალათაში და აფორმებს შეკვეთას, მფლობელი კი ყველაფერს ერთი პანელიდან მართავს.</p>
+            <ul class="feats">
+              <li data-i18n="keraF1">კატალოგი კატეგორიებით, ძებნით და ფილტრებით</li>
+              <li data-i18n="keraF2">კალათა, სურვილების სია და შეკვეთის გაფორმება</li>
+              <li data-i18n="keraF3">მომხმარებლის ანგარიში შეკვეთების ისტორიით</li>
+              <li data-i18n="keraF4">ადმინ პანელი პროდუქტებისა და შეკვეთებისთვის</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Tailwind CSS</li></ul>
+            <div class="actions">
+              <a class="btn btn-primary btn-sm" href="https://kera-shop.vercel.app" target="_blank" rel="noopener"><span data-i18n="viewLive">საიტის ნახვა</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="link" href="work/kera.html" data-i18n="caseStudy">პროექტის აღწერა</a>
+              <a class="link" href="https://github.com/lukazurash/kera-shop" target="_blank" rel="noopener">GitHub</a>
+            </div>
           </div>
         </article>
-        <article class="card card--wide reveal">
-          <a class="shot" href="https://solenne-hotels.vercel.app" target="_blank" rel="noopener">
-            <div class="bar"><i></i><i></i><i></i><span>solenne-hotels.vercel.app</span></div>
-            <img src="img/solenne.jpg" alt="Solenne — luxury hotel booking website, home page" width="1200" height="750" loading="lazy">
-          </a>
-          <div class="card-body">
-            <p class="kind" data-i18n="k7">სასტუმროების დაჯავშნის პლატფორმა</p>
-            <h3>Solenne</h3>
-            <p data-i18n="d7">ძვირადღირებული სასტუმროების კოლექცია: ძებნა თარიღებით და ფილტრებით, რუკა, სასტუმროს გვერდი ოთახებით, სრული დაჯავშნის პროცესი, სტუმრის ანგარიში და ადმინ პანელი. Next.js და Supabase. საჩვენებელი ვერსია.</p>
-            <ul class="chips"><li data-i18n="c_booking">ონლაინ დაჯავშნა</li><li data-i18n="c_map">რუკა</li><li data-i18n="c_admin">ადმინ პანელი</li><li>Next.js</li></ul>
-            <a class="more" href="https://solenne-hotels.vercel.app" target="_blank" rel="noopener"><span data-i18n="open">საიტის გახსნა</span> <span aria-hidden="true">↗</span></a>
-            <a class="more" href="https://github.com/lukazurash/solenne" target="_blank" rel="noopener"><span data-i18n="code">კოდი GitHub-ზე</span> <span aria-hidden="true">↗</span></a>
+
+        <!-- Solenne -->
+        <article class="project p-solenne" aria-labelledby="solenne-t">
+          <div class="visual reveal">
+            <a class="frame" href="work/solenne.html" aria-label="Solenne — case study">
+              <span class="tag" data-i18n="demoTag">საჩვენებელი პროექტი</span>
+              <img src="img/work/solenne-home-800.webp" srcset="img/work/solenne-home-800.webp 800w, img/work/solenne-home.webp 1440w" sizes="(min-width: 960px) 60vw, 92vw" width="1440" height="900" loading="lazy" alt="Solenne — luxury hotel booking platform, home page">
+            </a>
+            <div class="phone"><img src="img/work/solenne-mobile.webp" width="390" height="844" loading="lazy" alt="Solenne on a phone"></div>
+          </div>
+          <div class="text reveal">
+            <p class="kicker"><b>02</b> · <span data-i18n="solenneKind">სასტუმროების დაჯავშნის პლატფორმა</span></p>
+            <h3 id="solenne-t">Solenne</h3>
+            <p class="desc" data-i18n="solenneDesc">პრემიუმ სასტუმროების კოლექცია სრული დაჯავშნის პროცესით: სტუმარი ირჩევს თარიღებს, ხედავს თავისუფალ ოთახებს და ზუსტ ფასს ღამეების მიხედვით, მერე კი ჯავშანს რამდენიმე წამში აფორმებს.</p>
+            <ul class="feats">
+              <li data-i18n="solenneF1">ძებნა თარიღებით, სტუმრებით და ფილტრებით</li>
+              <li data-i18n="solenneF2">სასტუმროების რუკა და გალერეა</li>
+              <li data-i18n="solenneF3">ოთახის არჩევა და ფასის დეტალური გაანგარიშება</li>
+              <li data-i18n="solenneF4">სტუმრის ანგარიში და ადმინ პანელი</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>Next.js</li><li>Supabase</li><li>Leaflet</li><li>Motion</li></ul>
+            <div class="actions">
+              <a class="btn btn-primary btn-sm" href="https://solenne-hotels.vercel.app" target="_blank" rel="noopener"><span data-i18n="viewLive">საიტის ნახვა</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="link" href="work/solenne.html" data-i18n="caseStudy">პროექტის აღწერა</a>
+              <a class="link" href="https://github.com/lukazurash/solenne" target="_blank" rel="noopener">GitHub</a>
+            </div>
           </div>
         </article>
-        <article class="card card--wide reveal">
-          <a class="shot" href="https://aldera-delta.vercel.app" target="_blank" rel="noopener">
-            <div class="bar"><i></i><i></i><i></i><span>aldera-delta.vercel.app</span></div>
-            <img src="img/aldera.jpg" alt="Aldera — real estate marketplace for Georgia, home page" width="1200" height="750" loading="lazy">
-          </a>
-          <div class="card-body">
-            <p class="kind" data-i18n="k8">უძრავი ქონების პლატფორმა</p>
-            <h3>Aldera</h3>
-            <p data-i18n="d8">უძრავი ქონების მარკეტპლეისი საქართველოსთვის: ძებნა ფილტრებით, ინტერაქტიული რუკა ფასებით, ბინის გვერდი ფოტოგალერეით, შედარება, აგენტის კაბინეტი სტატისტიკით, ადმინ პანელი და ფასები ლარში, დოლარში ან ევროში ეროვნული ბანკის კურსით. Next.js და Supabase. საჩვენებელი ვერსია.</p>
-            <ul class="chips"><li data-i18n="c_map">რუკა</li><li data-i18n="c_search">ძებნა და ფილტრები</li><li data-i18n="c_admin">ადმინ პანელი</li><li>KA · EN</li></ul>
-            <a class="more" href="https://aldera-delta.vercel.app" target="_blank" rel="noopener"><span data-i18n="open">საიტის გახსნა</span> <span aria-hidden="true">↗</span></a>
-            <a class="more" href="https://github.com/lukazurash/aldera" target="_blank" rel="noopener"><span data-i18n="code">კოდი GitHub-ზე</span> <span aria-hidden="true">↗</span></a>
+
+        <!-- Aldera -->
+        <article class="project p-aldera" aria-labelledby="aldera-t">
+          <div class="mosaic reveal">
+            <a class="frame" href="work/aldera.html" aria-label="Aldera — case study">
+              <span class="tag" data-i18n="demoTag">საჩვენებელი პროექტი</span>
+              <img src="img/work/aldera-search-800.webp" srcset="img/work/aldera-search-800.webp 800w, img/work/aldera-search.webp 1440w" sizes="(min-width: 960px) 62vw, 92vw" width="1440" height="900" loading="lazy" alt="Aldera — property search with filters">
+            </a>
+            <a class="frame" href="work/aldera.html" tabindex="-1" aria-hidden="true"><img src="img/work/aldera-map-800.webp" width="800" height="500" loading="lazy" alt=""></a>
+            <a class="frame" href="work/aldera.html" tabindex="-1" aria-hidden="true"><img src="img/work/aldera-property-800.webp" width="800" height="500" loading="lazy" alt=""></a>
+          </div>
+          <div class="text reveal">
+            <div>
+              <p class="kicker"><b>03</b> · <span data-i18n="alderaKind">უძრავი ქონების მარკეტპლეისი</span></p>
+              <h3 id="aldera-t">Aldera</h3>
+              <p class="desc" data-i18n="alderaDesc">უძრავი ქონების პლატფორმა საქართველოსთვის: მყიდველები ეძებენ ბინებს რუკაზე და ფილტრებით, აგენტები ამატებენ განცხადებებს და ხედავენ სტატისტიკას, ადმინისტრატორი კი თითოეულ განცხადებას ამოწმებს.</p>
+              <div class="actions">
+                <a class="btn btn-primary btn-sm" href="https://aldera-delta.vercel.app" target="_blank" rel="noopener"><span data-i18n="viewLive">საიტის ნახვა</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <a class="link" href="work/aldera.html" data-i18n="caseStudy">პროექტის აღწერა</a>
+                <a class="link" href="https://github.com/lukazurash/aldera" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+            <div>
+              <ul class="feats">
+                <li data-i18n="alderaF1">ინტერაქტიული რუკა ფასებით და კლასტერებით</li>
+                <li data-i18n="alderaF2">ძებნა ფილტრებით, შედარება და შენახული ძიებები</li>
+                <li data-i18n="alderaF3">აგენტის კაბინეტი გრაფიკებით და განცხადების ოსტატით</li>
+                <li data-i18n="alderaF4">ფასები ლარში, დოლარში ან ევროში ეროვნული ბანკის კურსით</li>
+              </ul>
+              <ul class="chips" aria-label="Technologies"><li>Next.js</li><li>Supabase</li><li>MapLibre</li><li>Recharts</li><li>KA · EN</li></ul>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section alt" id="features">
+  <!-- Services -->
+  <section class="section" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <h2 data-i18n="fTitle">რას მიიღებთ</h2>
-        <p data-i18n="fSub">ყველაფერი, რაც მცირე ბიზნესს სჭირდება. არაფერი ზედმეტი.</p>
+      <header class="head reveal">
+        <p class="eyebrow" data-i18n="svcEyebrow">სერვისები</p>
+        <h2 id="services-title" data-i18n="svcTitle">რას ვაკეთებ თქვენი ბიზნესისთვის</h2>
+        <p data-i18n="svcSub">ყოველი პროექტი იწყება კითხვით: რა უნდა მოიტანოს საიტმა? მერე ვირჩევ ტექნოლოგიას, რომელიც ამ მიზანს ემსახურება.</p>
       </header>
-      <div class="grid">
-        <div class="feat reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><h3 data-i18n="f1t">ტელეფონზე სრულყოფილი</h3><p data-i18n="f1">კლიენტების უმეტესობა ტელეფონიდან შემოდის. საიტი ყველა ეკრანზე სწრაფად იტვირთება.</p></div>
-        <div class="feat reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><h3 data-i18n="f2t">ქართულად და ინგლისურად</h3><p data-i18n="f2">ადგილობრივებისთვისაც და ტურისტებისთვისაც. ენა ერთი ღილაკით იცვლება.</p></div>
-        <div class="feat reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8.5 8.5 0 1 1 8 19.1L4 20z"/><path d="M9 10.5h6M9 13.5h4"/></svg><h3 data-i18n="f3t">ჯავშანი და შეკვეთა WhatsApp-ზე</h3><p data-i18n="f3">ახალი სისტემის სწავლა არ გჭირდებათ: შეკვეთა პირდაპირ იმ WhatsApp-ში მოდის, რომელსაც უკვე იყენებთ.</p></div>
-        <div class="feat reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><h3 data-i18n="f4t">Google-ში მოძებნადი</h3><p data-i18n="f4">რუკა, სამუშაო საათები და სწორი მონაცემები, რომ Google-მა და კლიენტებმა მარტივად გიპოვონ.</p></div>
-        <div class="feat reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9.5h18M7 7.2h.01M9.5 7.2h.01"/></svg><h3 data-i18n="f5t">თქვენი დომენი</h3><p data-i18n="f5">მაგალითად yourname.ge. ჰოსტინგსა და დომენზე მე ვზრუნავ.</p></div>
-        <div class="feat reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5"/></svg><h3 data-i18n="f6t">ცვლილებები ნებისმიერ დროს</h3><p data-i18n="f6">ახალი ფასი, ფოტო ან საათები? მომწერეთ და საიტს განვაახლებ.</p></div>
+      <ul class="bento">
+        <li class="svc wide reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M9.5 6.5h.01"/></svg></span>
+          <h3 data-i18n="s1t">ბიზნეს საიტები</h3>
+          <p data-i18n="s1">საიტი, რომელიც ნათლად ამბობს რას სთავაზობთ, ტელეფონზე მყისიერად იტვირთება და ვიზიტორს ზარად, შეტყობინებად ან ჯავშნად აქცევს.</p>
+        </li>
+        <li class="svc wide reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg></span>
+          <h3 data-i18n="s2t">ონლაინ მაღაზიები</h3>
+          <p data-i18n="s2">ყიდეთ 24 საათის განმავლობაში: კატალოგი, კალათა, შეკვეთები და მართვის პანელი, სადაც პროდუქტებს და ფასებს თავად ცვლით.</p>
+          <p class="eg"><span data-i18n="egLabel">მაგალითი:</span> <a href="work/kera.html">Kera</a></p>
+        </li>
+        <li class="svc reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></span>
+          <h3 data-i18n="s3t">დაჯავშნის სისტემები</h3>
+          <p data-i18n="s3">კლიენტი თავად ჯავშნის თავისუფალ დროს ან ოთახს, თქვენ კი ტელეფონზე აღარ ხარჯავთ საათებს.</p>
+          <p class="eg"><span data-i18n="egLabel">მაგალითი:</span> <a href="work/solenne.html">Solenne</a></p>
+        </li>
+        <li class="svc reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg></span>
+          <h3 data-i18n="s4t">უძრავი ქონების პლატფორმები</h3>
+          <p data-i18n="s4">განცხადებები რუკაზე, ძებნა ფილტრებით და აგენტების კაბინეტი, რომ მყიდველი და გამყიდველი ერთმანეთს სწრაფად იპოვონ.</p>
+          <p class="eg"><span data-i18n="egLabel">მაგალითი:</span> <a href="work/aldera.html">Aldera</a></p>
+        </li>
+        <li class="svc reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
+          <h3 data-i18n="s5t">ინდივიდუალური ვებ-აპლიკაციები</h3>
+          <p data-i18n="s5">შიდა სისტემები, კლიენტის კაბინეტები და პორტალები, რომლებიც თქვენს კონკრეტულ სამუშაო პროცესს ერგება და ხელით შრომას ამცირებს.</p>
+        </li>
+        <li class="svc full reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5"/></svg></span>
+          <h3 data-i18n="s6t">საიტის რედიზაინი და ოპტიმიზაცია</h3>
+          <p data-i18n="s6">ძველი საიტი ნელია ან ტელეფონზე ცუდად ჩანს? ვანახლებ დიზაინს, ვაჩქარებ ჩატვირთვას და ვასწორებ სტრუქტურას, რომ Google-მაც და კლიენტებმაც უკეთ გიპოვონ.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Why work with me -->
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap why">
+      <header class="head reveal">
+        <p class="eyebrow" data-i18n="whyEyebrow">რატომ მე</p>
+        <h2 id="why-title" data-i18n="whyTitle">რაზე შეგიძლიათ დაეყრდნოთ</h2>
+        <p data-i18n="whySub">ერთი ადამიანი პირველი ზარიდან გაშვებამდე: იცით, ვისთან საუბრობთ და ვინ წერს თქვენს კოდს.</p>
+      </header>
+      <ul class="why-list">
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w1t">თანამედროვე დიზაინი</span></h3><p data-i18n="w1">ყველა ეკრანზე მოწესრიგებული და ბრენდს მორგებული, შაბლონის გარეშე.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w2t">სწრაფი ჩატვირთვა</span></h3><p data-i18n="w2">ოპტიმიზებული სურათები და მსუბუქი კოდი: ვიზიტორი არ ელოდება და არ მიდის.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w3t">ჯერ ტელეფონი</span></h3><p data-i18n="w3">თქვენი კლიენტების უმეტესობა ტელეფონიდან მოდის, ამიტომ ტელეფონის ვერსიით ვიწყებ.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w4t">SEO-ზე მორგებული</span></h3><p data-i18n="w4">სწორი სტრუქტურა, მეტამონაცემები და sitemap, რომ საძიებო სისტემებმა გიპოვონ.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w5t">უსაფრთხო და მოვლადი</span></h3><p data-i18n="w5">შემოწმებული ფორმები, დაცული მონაცემები და სუფთა კოდი, რომელსაც ნებისმიერი დეველოპერი გაიგებს.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w6t">მკაფიო კომუნიკაცია</span></h3><p data-i18n="w6">ქართულად ან ინგლისურად, ტექნიკური ჟარგონის გარეშე. ყოველთვის იცით, სად ვართ.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w7t">ინდივიდუალური გადაწყვეტა</span></h3><p data-i18n="w7">ვაკეთებ იმას, რაც თქვენს ბიზნესს სჭირდება, და არა იმას, რაც მზა შაბლონშია.</p></li>
+        <li class="reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="w8t">მხარდაჭერა გაშვების შემდეგ</span></h3><p data-i18n="w8">ახალი ფასი, ფოტო ან გვერდი? მომწერეთ და საიტს განვაახლებ.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="eyebrow" data-i18n="procEyebrow">პროცესი</p>
+        <h2 id="process-title" data-i18n="procTitle">ოთხი ნაბიჯი იდეიდან გაშვებამდე</h2>
+        <p data-i18n="procSub">ყოველ ეტაპზე ხედავთ შედეგს და ამბობთ თქვენს აზრს, სანამ შემდეგზე გადავალთ.</p>
+      </header>
+      <div class="steps" id="steps" role="list">
+        <span class="track" aria-hidden="true"></span>
+        <div class="step reveal" role="listitem"><span class="n">01</span><h3 data-i18n="p1t">კვლევა</h3><p data-i18n="p1">ვიგებ თქვენს ბიზნესს, მიზნებს, მომხმარებლებს და იმას, რა უნდა შეძლოს საიტმა.</p></div>
+        <div class="step reveal" role="listitem"><span class="n">02</span><h3 data-i18n="p2t">დიზაინი</h3><p data-i18n="p2">ვქმნი ვიზუალურ მიმართულებას და გვერდების სტრუქტურას, რომ ვიზიტორმა მარტივად იპოვოს საჭირო.</p></div>
+        <div class="step reveal" role="listitem"><span class="n">03</span><h3 data-i18n="p3t">დეველოპმენტი</h3><p data-i18n="p3">ვაწყობ მთლიან საიტს და ვამოწმებ ტელეფონზე, პლანშეტზე და კომპიუტერზე.</p></div>
+        <div class="step reveal" role="listitem"><span class="n">04</span><h3 data-i18n="p4t">გაშვება</h3><p data-i18n="p4">საიტი გადის თქვენს დომენზე, მე კი ვრჩები მხარდაჭერისთვის და განახლებებისთვის.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="process">
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <h2 data-i18n="pTitle">როგორ ვმუშაობთ</h2>
-        <p data-i18n="pSub">სამი მარტივი ნაბიჯი, დაახლოებით ერთ კვირაში.</p>
+      <header class="head reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">ჩემ შესახებ</p>
+        <h2 id="about-title" data-i18n="aboutTitle">გამარჯობა, მე ლუკა ვარ.</h2>
       </header>
-      <ol class="steps">
-        <li class="reveal"><span class="num">1</span><h3 data-i18n="s1t">მომწერეთ</h3><p data-i18n="s1">მომიყევით თქვენი ბიზნესის შესახებ და გამომიგზავნეთ ფოტოები და ფასები.</p></li>
-        <li class="reveal"><span class="num">2</span><h3 data-i18n="s2t">ვაკეთებ საიტს</h3><p data-i18n="s2">დაახლოებით ერთ კვირაში გაჩვენებთ მზა ვერსიას და ერთად დავხვეწავთ.</p></li>
-        <li class="reveal"><span class="num">3</span><h3 data-i18n="s3t">გაშვება</h3><p data-i18n="s3">საიტი გადის თქვენს დომენზე. შემდგომ ცვლილებებსაც მე ვაკეთებ.</p></li>
-      </ol>
+      <div class="about">
+        <div class="reveal">
+          <p class="big" data-i18n="about1">ვარ ვებ-დეველოპერი თბილისიდან. ვაკეთებ საიტებს და ვებ-აპლიკაციებს ბიზნესებისთვის, რომლებსაც ინტერნეტში მეტი კლიენტი სჭირდებათ.</p>
+          <p data-i18n="about2">ვმუშაობ თავიდან ბოლომდე: დიზაინი, ფრონტენდი, მონაცემთა ბაზა და გაშვება. ზემოთ მოცემული პროექტები ჩემი აწყობილია, მათი კოდი კი ღიაა GitHub-ზე, ასე რომ შეგიძლიათ თავად შეამოწმოთ, როგორ ვმუშაობ.</p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt data-i18n="fBase">ადგილი</dt><dd data-i18n="fBaseV">თბილისი, საქართველო</dd></div>
+          <div><dt data-i18n="fLang">ენები</dt><dd data-i18n="fLangV">ქართული, ინგლისური</dd></div>
+          <div><dt data-i18n="fStack">ძირითადი სტეკი</dt><dd>Next.js · TypeScript · Supabase</dd></div>
+          <div><dt data-i18n="fCode">კოდი</dt><dd><a class="link" href="https://github.com/lukazurash" target="_blank" rel="noopener">github.com/lukazurash</a></dd></div>
+        </dl>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="contact">
-    <div class="wrap">
-      <div class="contact reveal">
-        <h2 data-i18n="cTitle">მოდით, თქვენი საიტიც ავაწყოთ.</h2>
-        <p data-i18n="cSub">მომწერეთ და ფასსა და დეტალებს სიამოვნებით აგიხსნით.</p>
-        <div class="cta" id="contactBtns"></div>
+  <!-- Contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="cEyebrow">კონტაქტი</p>
+        <h2 id="contact-title" data-i18n="cTitle">გაქვთ პროექტის იდეა? მოდით, ერთად ავაწყოთ.</h2>
+        <p class="lead" data-i18n="cLead">მომიყევით თქვენი ბიზნესის შესახებ. ერთი სამუშაო დღის განმავლობაში გიპასუხებთ და აგიხსნით, რა ღირს და რამდენი დრო დასჭირდება.</p>
+        <div class="direct" id="direct"></div>
+        <div class="socials" id="socials"></div>
       </div>
+
+      <form class="form reveal" id="form" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="f-name" data-i18n="lName">სახელი</label>
+            <input id="f-name" name="name" autocomplete="name" maxlength="100" required aria-describedby="e-name">
+            <p class="err" id="e-name" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="lEmail">ელფოსტა</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="e-email">
+            <p class="err" id="e-email" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="f-type" data-i18n="lType">ბიზნესის ტიპი</label>
+            <select id="f-type" name="type" required aria-describedby="e-type">
+              <option value="" data-i18n="tChoose">აირჩიეთ</option>
+              <option value="restaurant" data-i18n="tRestaurant">რესტორანი ან კაფე</option>
+              <option value="hotel" data-i18n="tHotel">სასტუმრო ან საოჯახო სასტუმრო</option>
+              <option value="shop" data-i18n="tShop">მაღაზია ან ონლაინ გაყიდვები</option>
+              <option value="realestate" data-i18n="tRealEstate">უძრავი ქონება</option>
+              <option value="services" data-i18n="tServices">სერვისები (სალონი, კლინიკა, სხვა)</option>
+              <option value="startup" data-i18n="tStartup">სტარტაპი ან ვებ-აპლიკაცია</option>
+              <option value="other" data-i18n="tOther">სხვა</option>
+            </select>
+            <p class="err" id="e-type" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-budget"><span data-i18n="lBudget">ბიუჯეტი</span> <small data-i18n="optional">(არასავალდებულო)</small></label>
+            <select id="f-budget" name="budget">
+              <option value="" data-i18n="bNone">არ ვიცი ჯერ</option>
+              <option value="< 1,000 GEL" data-i18n="b1">1 000 ₾-მდე</option>
+              <option value="1,000–3,000 GEL" data-i18n="b2">1 000 – 3 000 ₾</option>
+              <option value="3,000–7,000 GEL" data-i18n="b3">3 000 – 7 000 ₾</option>
+              <option value="7,000+ GEL" data-i18n="b4">7 000 ₾-ზე მეტი</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-msg" data-i18n="lMsg">პროექტის აღწერა</label>
+          <textarea id="f-msg" name="message" maxlength="3000" required aria-describedby="e-msg" data-i18n-ph="phMsg" placeholder="რას აკეთებს თქვენი ბიზნესი და რა უნდა შეძლოს საიტმა?"></textarea>
+          <p class="err" id="e-msg" aria-live="polite"></p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-primary submit" type="submit" id="submit"><span data-i18n="send">შეტყობინების გაგზავნა</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="how" id="how"></p>
+        <div class="result" id="result" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap"><p><span>© 2026</span> <span data-i18n="foot">ლუკა · თბილისი, საქართველო</span></p></div>
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M11 8v16h10"/></svg><span data-i18n="brand">ლუკა</span> <small data-i18n="footRole">ვებ-დეველოპერი · თბილისი</small></a>
+    <nav aria-label="Footer">
+      <a href="#work" data-i18n="nWork">პროექტები</a>
+      <a href="#services" data-i18n="nServices">სერვისები</a>
+      <a href="#about" data-i18n="nAbout">ჩემ შესახებ</a>
+      <a href="#contact" data-i18n="nContact">კონტაქტი</a>
+      <a href="https://github.com/lukazurash" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <p>© 2026 <span data-i18n="brand">ლუკა</span></p>
+  </div>
 </footer>
 
-<script src="app.js?v=9"></script>
+<script src="js/i18n.js?v=1"></script>
+<script src="js/site.js?v=1"></script>
 </body>
 </html>
